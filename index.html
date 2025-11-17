@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teaching Python — Step by Step</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo" aria-hidden="true">🐍</span>
+            <h1>Teaching Python</h1>
+            <h1 style="text-align: center;">Made by Sumesh kumar</h1>
+        </div>
+        <div class="header-actions">
+            <button id="expandAllBtn" class="secondary" title="Open all topics">Expand all</button>
+            <button id="collapseAllBtn" class="secondary" title="Collapse all topics">Collapse all</button>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="sidebar-search">
+                <input id="topicSearch" type="text" placeholder="Search topics…" aria-label="Search topics">
+            </div>
+            <nav aria-label="Topic navigation">
+                <ul id="navList">
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#setup">Setup</a></li>
+                    <li><a href="#variables">Variables</a></li>
+                    <li><a href="#variables-basics">Variables: Basics</a></li>
+                    <li><a href="#variables-10">Variables: 10 Examples</a></li>
+                    <li><a href="#data-types">Data Types</a></li>
+                    <li><a href="#data-type-basics">Data Types: Basics</a></li>
+                    <li><a href="#data-types-10">Data Types: 10 Examples</a></li>
+                    <li><a href="#operators">Operators</a></li>
+                    <li><a href="#operators-basics">Operators: Basics</a></li>
+                    <li><a href="#operators-10">Operators: 10 Examples</a></li>
+                    <li><a href="#control-flow">Control Flow</a></li>
+                    <li><a href="#control-flow-basics">Control Flow: Basics</a></li>
+                    <li><a href="#control-flow-10">Control Flow: 10 Examples</a></li>
+                    <li><a href="#loops">Loops</a></li>
+                    <li><a href="#loops-basics">Loops: Basics</a></li>
+                    <li><a href="#loops-10">Loops: 10 Examples</a></li>
+                    <li><a href="#functions">Functions</a></li>
+                    <li><a href="#functions-basics">Functions: Basics</a></li>
+                    <li><a href="#functions-10">Functions: 10 Examples</a></li>
+                    <li><a href="#strings">Strings</a></li>
+                    <li><a href="#strings-basics">Strings: Basics</a></li>
+                    <li><a href="#strings-10">Strings: 10 Examples</a></li>
+                    <li><a href="#lists">Lists</a></li>
+                    <li><a href="#lists-basics">Lists: Basics</a></li>
+                    <li><a href="#lists-10">Lists: 10 Examples</a></li>
+                    <li><a href="#tuples">Tuples</a></li>
+                    <li><a href="#tuples-basics">Tuples: Basics</a></li>
+                    <li><a href="#tuples-10">Tuples: 10 Examples</a></li>
+                    <li><a href="#sets">Sets</a></li>
+                    <li><a href="#sets-basics">Sets: Basics</a></li>
+                    <li><a href="#sets-10">Sets: 10 Examples</a></li>
+                    <li><a href="#dicts">Dictionaries</a></li>
+                    <li><a href="#dicts-basics">Dictionaries: Basics</a></li>
+                    <li><a href="#dicts-10">Dictionaries: 10 Examples</a></li>
+                    <li><a href="#files">File I/O</a></li>
+                    <li><a href="#files-basics">File I/O: Basics</a></li>
+                    <li><a href="#files-10">File I/O: 10 Examples</a></li>
+                    <li><a href="#exceptions">Exceptions</a></li>
+                    <li><a href="#exceptions-basics">Exceptions: Basics</a></li>
+                    <li><a href="#exceptions-10">Exceptions: 10 Examples</a></li>
+                    <li><a href="#oop">Object-Oriented</a></li>
+                    <li><a href="#oop-basics">OOP: Basics</a></li>
+                    <li><a href="#oop-10">OOP: 10 Examples</a></li>
+                    <li><a href="#comprehensions">Comprehensions</a></li>
+                    <li><a href="#comprehensions-basics">Comprehensions: Basics</a></li>
+                    <li><a href="#comprehensions-10">Comprehensions: 10 Examples</a></li>
+                    <li><a href="#modules">Modules & Packages</a></li>
+                    <li><a href="#modules-basics">Modules: Basics</a></li>
+                    <li><a href="#modules-10">Modules: 10 Examples</a></li>
+                    <li><a href="#generators">Generators</a></li>
+                    <li><a href="#generators-basics">Generators: Basics</a></li>
+                    <li><a href="#generators-10">Generators: 10 Examples</a></li>
+                    <li><a href="#decorators">Decorators</a></li>
+                    <li><a href="#decorators-basics">Decorators: Basics</a></li>
+                    <li><a href="#decorators-10">Decorators: 10 Examples</a></li>
+                    <li><a href="#practice">Practice</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <section id="introduction" class="topic">
+                <h2>Introduction</h2>
+                <p>Welcome! This site teaches Python step by step with short explanations, runnable code samples, and exercises. Start from the top and work down, or jump to any topic from the sidebar.</p>
+                <div class="code-block">
+                    <pre><code class="language-python">print("Hello, Python!")</code></pre>
+                    <div class="code-actions"><button class="copy-btn" aria-label="Copy code">Copy</button></div>
+                </div>
+            </section>
+
+            <details id="setup" class="topic">
+                <summary><h2>Setup</h2></summary>
+                <div class="topic-body">
+                    <ol>
+                        <li>Install Python from the official site: <a href="https://www.python.org/downloads/" target="_blank" rel="noreferrer noopener">python.org</a>.</li>
+                        <li>Open a terminal (or Command Prompt) and verify:</li>
+                    </ol>
+                    <div class="code-block">
+                        <pre><code class="language-bash">python --version
+pip --version</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                    <p>Create and run your first script:</p>
+                    <div class="code-block">
+                        <pre><code class="language-bash">echo print('Hello from file') &gt; hello.py
+python hello.py</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="data-type-basics" class="topic">
+                <h2>Data Types: Basics</h2>
+                <p><strong>What is a data type?</strong> A data type describes the kind of value stored in a variable and what operations are valid on it. For example, numbers support arithmetic, while strings support text operations like joining and slicing.</p>
+                <p><strong>Why use data types?</strong></p>
+                <ul>
+                    <li><strong>Correctness</strong>: Prevents invalid operations (e.g., adding a number to a dictionary).</li>
+                    <li><strong>Clarity</strong>: Signals intent (text vs number vs collection).</li>
+                    <li><strong>Performance</strong>: Lets Python use optimized implementations for each type.</li>
+                    <li><strong>Features</strong>: Each type comes with powerful, specialized methods.</li>
+                </ul>
+            </section>
+
+            <details id="data-types-10" class="topic">
+                <summary><h2>Data Types: 10 Examples Each</h2></summary>
+                <div class="topic-body">
+                    <div class="card-grid">
+                        <article class="card">
+                            <h3>int — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python"># 1) arithmetic
+print(7 + 5)
+# 2) integer division
+print(7 // 3)
+# 3) modulo
+print(7 % 3)
+# 4) power
+print(2 ** 10)
+# 5) absolute
+print(abs(-42))
+# 6) bitwise AND
+print(6 & 3)
+# 7) bitwise OR
+print(6 | 3)
+# 8) left shift
+print(1 << 5)
+# 9) str to int
+print(int("123"))
+# 10) base conversion
+print(int("1010", 2))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>float — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">import math
+# 1) addition
+print(0.1 + 0.2)
+# 2) multiplication
+print(3.5 * 2)
+# 3) division
+print(7 / 2)
+# 4) floor &amp; ceil
+print(math.floor(3.7), math.ceil(3.1))
+# 5) round
+print(round(3.14159, 2))
+# 6) to int
+print(int(3.9))
+# 7) is_integer
+print((4.0).is_integer(), (4.1).is_integer())
+# 8) format
+print(f"{math.pi:.3f}")
+# 9) infinity
+print(math.isinf(float('inf')))
+# 10) NaN
+x = float('nan')
+print(math.isnan(x))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>complex — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">import cmath
+# 1) create
+z = 2 + 3j
+print(z)
+# 2) conjugate
+print(z.conjugate())
+# 3) real/imag
+print(z.real, z.imag)
+# 4) addition
+print(z + (1 - 2j))
+# 5) multiplication
+print(z * (1 + 1j))
+# 6) magnitude
+print(abs(z))
+# 7) phase
+print(cmath.phase(z))
+# 8) from polar
+r, phi = 5, cmath.pi/4
+print(cmath.rect(r, phi))
+# 9) power
+print(z ** 2)
+# 10) division
+print(z / (1j))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>bool — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python"># 1) comparison
+print(5 &gt; 3)
+# 2) equality
+print(3 == 3)
+# 3) and
+print(True and False)
+# 4) or
+print(True or False)
+# 5) not
+print(not False)
+# 6) truthiness (non-empty string)
+print(bool("hi"))
+# 7) truthiness (empty list)
+print(bool([]))
+# 8) sum of bools
+print(sum([True, False, True]))
+# 9) bool is int subclass
+print(isinstance(True, int), True + True)
+# 10) used in if
+x = 10
+if x: print("x is truthy")</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>str — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">s = "Python"
+# 1) length
+print(len(s))
+# 2) index/slice
+print(s[0], s[1:4])
+# 3) case
+print(s.upper(), s.lower())
+# 4) replace
+print(s.replace("Py", "My"))
+# 5) find
+print(s.find("th"))
+# 6) split
+print("a,b,c".split(","))
+# 7) join
+print("-".join(["a","b","c"]))
+# 8) f-string
+name = "Ada"; age = 36
+print(f"{name} is {age}")
+# 9) strip
+print("  spaced  ".strip())
+# 10) encode/decode
+b = "Å".encode("utf-8"); print(b, b.decode("utf-8"))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>list — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">nums = [3, 1, 4]
+# 1) append
+nums.append(1); print(nums)
+# 2) extend
+nums.extend([5, 9]); print(nums)
+# 3) insert
+nums.insert(1, 2); print(nums)
+# 4) remove first occurrence
+nums.remove(1); print(nums)
+# 5) pop
+print(nums.pop()); print(nums)
+# 6) slice
+print(nums[:3])
+# 7) sort
+nums.sort(); print(nums)
+# 8) reverse
+nums.reverse(); print(nums)
+# 9) list comprehension
+print([n * n for n in nums])
+# 10) sum/min/max
+print(sum(nums), min(nums), max(nums))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>tuple — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">t = (1, 2, 3)
+# 1) length
+print(len(t))
+# 2) unpacking
+a, b, c = t; print(a, b, c)
+# 3) nesting
+u = (t, ("a", "b")); print(u)
+# 4) slice
+print(t[1:])
+# 5) count
+print(t.count(2))
+# 6) index
+print(t.index(3))
+# 7) swap values
+x, y = 10, 20; x, y = y, x; print(x, y)
+# 8) tuple as dict key
+d = {(1, 2): "point"}; print(d[(1, 2)])
+# 9) new tuple (immutability)
+t2 = t + (4,); print(t, t2)
+# 10) return multiple values
+def pair(): return (5, 6)
+p, q = pair(); print(p, q)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>range — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python"># 1) basic
+r = range(5); print(list(r))
+# 2) start/stop
+print(list(range(2, 6)))
+# 3) step
+print(list(range(0, 10, 2)))
+# 4) negative step
+print(list(range(5, 0, -1)))
+# 5) length
+print(len(range(100)))
+# 6) membership
+print(7 in range(10))
+# 7) sum
+print(sum(range(101)))
+# 8) slice a range
+rr = range(0, 10, 1); print(rr[2:8:2])
+# 9) attributes
+r2 = range(3, 9, 3); print(r2.start, r2.stop, r2.step)
+# 10) iterate
+for i in range(3): print(i, end=' '); print()</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>dict — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">user = {"name": "Ada", "age": 36}
+# 1) access
+print(user["name"])
+# 2) get with default
+print(user.get("city", "NA"))
+# 3) set/update
+user["city"] = "London"; print(user)
+# 4) update many
+user.update({"age": 37, "lang": "Python"}); print(user)
+# 5) keys
+print(list(user.keys()))
+# 6) values
+print(list(user.values()))
+# 7) items
+print(list(user.items()))
+# 8) dict comprehension
+squares = {n: n * n for n in range(4)}; print(squares)
+# 9) pop
+print(user.pop("lang")); print(user)
+# 10) membership
+print("age" in user)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>set — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">a, b = {1, 2, 3}, {3, 4, 5}
+# 1) add
+a.add(4); print(a)
+# 2) update
+a.update([5, 6]); print(a)
+# 3) discard
+a.discard(6); print(a)
+# 4) union
+print(a | b)
+# 5) intersection
+print(a &amp; b)
+# 6) difference
+print(a - b)
+# 7) symmetric difference
+print(a ^ b)
+# 8) subset/superset
+print({1, 2} &lt;= a, a &gt;= {1, 2})
+# 9) set comprehension
+print({n * n for n in range(5)})
+# 10) unique from list
+print(set([1, 1, 2, 3, 3]))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>frozenset — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">fs = frozenset([1, 2, 2, 3])
+# 1) show
+print(fs)
+# 2) union
+print(fs | {3, 4})
+# 3) intersection
+print(fs &amp; {2, 4})
+# 4) difference
+print(fs - {1})
+# 5) symmetric difference
+print(fs ^ {3, 5})
+# 6) subset/superset
+print(fs &lt;= {1, 2, 3, 4}, fs &gt;= {1, 2})
+# 7) as dict key
+d = {fs: 'frozen'}; print(d[fs])
+# 8) length
+print(len(fs))
+# 9) membership
+print(2 in fs)
+# 10) iterate
+for x in fs: print(x, end=' '); print()</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>bytes — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python"># 1) literal
+b = b'ABC'; print(b)
+# 2) from list
+b2 = bytes([65, 66, 67]); print(b2)
+# 3) indexing
+print(b[0])
+# 4) slicing
+print(b[1:])
+# 5) find
+print(b.find(b'B'))
+# 6) split
+print(b'1,2,3'.split(b','))
+# 7) join
+print(b'-'.join([b'a', b'b']))
+# 8) hex
+print(b.hex())
+# 9) decode
+print(b2.decode('ascii'))
+# 10) len
+print(len(b))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>bytearray — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">ba = bytearray(b'ABC')
+# 1) modify
+ba[0] = 90; print(ba)
+# 2) append
+ba.append(68); print(ba)
+# 3) extend
+ba.extend(b'EF'); print(ba)
+# 4) pop
+print(ba.pop()); print(ba)
+# 5) reverse
+ba.reverse(); print(ba)
+# 6) slice assign
+ba[1:3] = b'XY'; print(ba)
+# 7) insert
+ba.insert(1, 95); print(ba)
+# 8) to bytes
+b = bytes(ba); print(b)
+# 9) decode
+print(b.decode('latin1'))
+# 10) clear
+ba.clear(); print(ba)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>memoryview — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python">ba = bytearray(b'ABCDE')
+mv = memoryview(ba)
+# 1) slice view
+sub = mv[1:4]; print(sub.tobytes())
+# 2) modify via view
+sub[0] = ord('Z'); print(ba)
+# 3) readonly from bytes
+rb = memoryview(b'12345'); print(rb.readonly)
+# 4) nbytes
+print(mv.nbytes)
+# 5) itemsize
+print(mv.itemsize)
+# 6) tobytes
+print(mv.tobytes())
+# 7) bytes() copy
+print(bytes(mv))
+# 8) write through view
+mv[2] = ord('Y'); print(ba)
+# 9) len
+print(len(mv))
+# 10) zero-copy object reference
+print(mv.obj is ba)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <h3>NoneType — 10 examples</h3>
+                            <div class="code-block">
+                                <pre><code class="language-python"># 1) assign None
+x = None; print(x is None)
+# 2) function returns None implicitly
+def f(): pass
+print(f() is None)
+# 3) explicit None return
+def g(): return None
+print(g() is None)
+# 4) guard check
+name = None
+if name is None: print("no name")
+# 5) default parameter sentinel
+def append_if(value, seq=None):
+    if seq is None: seq = []
+    seq.append(value)
+    return seq
+print(append_if(1)); print(append_if(2))
+# 6) dict.get default None
+d = {}; print(d.get('missing') is None)
+# 7) use None to clear
+d['maybe'] = 10; d['maybe'] = None; print(d)
+# 8) None is falsy
+print(bool(None))
+# 9) coalesce
+val = None or 'fallback'; print(val)
+# 10) sentinel in data
+items = [1, 2, None, 3]; print(items)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </details>
+
+            <details id="variables" class="topic">
+                <summary><h2>Variables</h2></summary>
+                <div class="topic-body">
+                    <p>Variables are created when you first assign a value. Names use lowercase_with_underscores by convention.</p>
+                    <div class="code-block">
+                        <pre><code class="language-python">course_name = "Python"
+lesson_number = 1
+pi_approx = 3.14159
+is_beginner = True
+
+print(course_name, lesson_number, pi_approx, is_beginner)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="data-types" class="topic open-by-default">
+                <summary><h2>Data Types</h2></summary>
+                <div class="topic-body">
+                    <p>Python has rich built-in types. Click Copy to try each example in your interpreter.</p>
+                    <div class="card-grid">
+                        <article class="card">
+                            <h3>int</h3>
+                            <p>Whole numbers of arbitrary precision.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">x = 42
+print(type(x), x)
+print(10 ** 25)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>float</h3>
+                            <p>Floating-point numbers (double-precision).</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">y = 3.5
+print(type(y), y)
+print(0.1 + 0.2)  # Beware of binary rounding</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>complex</h3>
+                            <p>Complex numbers with real and imaginary parts.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">z = 2 + 3j
+print(type(z), z.real, z.imag)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>bool</h3>
+                            <p>True/False values. Note: <code>bool</code> is a subclass of <code>int</code>.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">a = True
+b = False
+print(type(a), a + a, a == 1, b == 0)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>str</h3>
+                            <p>Text strings (Unicode).</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">s = "Hello, world!"
+print(s.upper())
+print(s[7:12])  # slicing
+print(f"Length: {len(s)}")</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>list</h3>
+                            <p>Mutable ordered collection.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">nums = [1, 2, 3]
+nums.append(4)
+print(nums)
+print(nums[0], nums[-1])</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>tuple</h3>
+                            <p>Immutable ordered collection.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">point = (10, 20)
+x, y = point
+print(point, x, y)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>range</h3>
+                            <p>Arithmetic progressions, often used for loops.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">for i in range(3):
+    print(i)
+
+print(list(range(2, 10, 3)))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>dict</h3>
+                            <p>Key-value mapping.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">user = {"name": "Ada", "lang": "Python"}
+user["city"] = "London"
+print(user, user.get("name"))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>set</h3>
+                            <p>Unordered collection of unique elements.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">letters = set("banana")
+print(letters)
+print({1, 2, 3} | {3, 4})  # union</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>frozenset</h3>
+                            <p>Immutable set.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">fs = frozenset({1, 2, 2, 3})
+print(fs)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>bytes</h3>
+                            <p>Immutable sequence of bytes.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">b = b"ABC"
+print(type(b), b, list(b))</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>bytearray</h3>
+                            <p>Mutable sequence of bytes.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">ba = bytearray(b"ABC")
+ba[0] = 90  # 'Z'
+print(ba, ba.decode())</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>memoryview</h3>
+                            <p>Zero-copy view of bytes-like objects.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">mv = memoryview(b"ABCDE")
+print(mv[1:4].tobytes())</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3>NoneType</h3>
+                            <p>Represents the absence of a value.</p>
+                            <div class="code-block">
+                                <pre><code class="language-python">result = None
+print(result is None)</code></pre>
+                                <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </details>
+
+            <details id="operators" class="topic">
+                <summary><h2>Operators</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">a, b = 7, 3
+print(a + b, a - b, a * b, a / b, a // b, a % b, a ** b)
+print(a &gt; b, a == b, a != b)
+print((a &gt; 5) and (b &lt; 5))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="control-flow" class="topic">
+                <summary><h2>Control Flow</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">score = 74
+if score &gt;= 90:
+    grade = "A"
+elif score &gt;= 80:
+    grade = "B"
+elif score &gt;= 70:
+    grade = "C"
+else:
+    grade = "D"
+
+print(grade)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="loops" class="topic">
+                <summary><h2>Loops</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">for n in [1, 2, 3]:
+    print("for:", n)
+
+i = 0
+while i &lt; 3:
+    print("while:", i)
+    i += 1</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="functions" class="topic">
+                <summary><h2>Functions</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">def greet(name: str, excited: bool = False) -&gt; str:
+    message = f"Hello, {name}"
+    if excited:
+        message += "!"
+    return message
+
+print(greet("Ada"))
+print(greet("Ada", True))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="strings" class="topic">
+                <summary><h2>Strings</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">s = "  Python is fun!  "
+print(s.strip().replace(" ", "-").lower())
+print(", ".join(["a", "b", "c"]))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="lists" class="topic">
+                <summary><h2>Lists</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">data = [3, 1, 4, 1, 5]
+data.sort()
+data.append(9)
+print(data)
+print([n * n for n in data])</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="tuples" class="topic">
+                <summary><h2>Tuples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">person = ("Ada", 36)
+name, age = person
+print(f"{name} is {age}")</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="sets" class="topic">
+                <summary><h2>Sets</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">a, b = {1, 2, 3}, {3, 4}
+print(a | b)  # union
+print(a &amp; b)  # intersection
+print(a - b)  # difference</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="dicts" class="topic">
+                <summary><h2>Dictionaries</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">counts = {}
+for ch in "banana":
+    counts[ch] = counts.get(ch, 0) + 1
+print(counts)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="files" class="topic">
+                <summary><h2>File I/O</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">from pathlib import Path
+
+path = Path("sample.txt")
+path.write_text("Hello file!\n")
+print(path.read_text())</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="exceptions" class="topic">
+                <summary><h2>Exceptions</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">try:
+    x = int("not-a-number")
+except ValueError as exc:
+    print("Conversion failed:", exc)
+finally:
+    print("Always runs")</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="oop" class="topic">
+                <summary><h2>Object-Oriented</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">class Counter:
+    def __init__(self, start: int = 0) -&gt; None:
+        self.value = start
+
+    def increment(self) -&gt; None:
+        self.value += 1
+
+    def __repr__(self) -&gt; str:
+        return f"Counter(value={self.value})"
+
+c = Counter()
+c.increment()
+print(c)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="comprehensions" class="topic">
+                <summary><h2>Comprehensions</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">squares = [n * n for n in range(6)]
+evens = {n for n in range(10) if n % 2 == 0}
+lookup = {ch: ord(ch) for ch in "abc"}
+print(squares, evens, lookup)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="modules" class="topic">
+                <summary><h2>Modules & Packages</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">import math
+from datetime import date
+
+print(math.sqrt(16))
+print(date.today())</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="generators" class="topic">
+                <summary><h2>Generators</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">def countdown(n: int):
+    while n &gt; 0:
+        yield n
+        n -= 1
+
+print(list(countdown(5)))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <details id="decorators" class="topic">
+                <summary><h2>Decorators</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">from time import perf_counter
+
+def timed(func):
+    def wrapper(*args, **kwargs):
+        start = perf_counter()
+        result = func(*args, **kwargs)
+        elapsed = perf_counter() - start
+        print(f"{func.__name__} took {elapsed:.6f}s")
+        return result
+    return wrapper
+
+@timed
+def compute():
+    return sum(range(100000))
+
+print(compute())</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+            
+            <section id="variables-basics" class="topic">
+                <h2>Variables: Basics</h2>
+                <p><strong>What is a variable?</strong> A named reference to a value stored in memory. Python binds names to objects.</p>
+                <ul>
+                    <li><strong>Dynamic typing</strong>: a name can point to values of different types over time.</li>
+                    <li><strong>Assignment</strong>: <code>=</code> binds a name to a value (object).</li>
+                    <li><strong>Multiple assignment</strong>: unpack tuples/lists into names.</li>
+                </ul>
+            </section>
+
+            <details id="variables-10" class="topic">
+                <summary><h2>Variables: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) simple assignment
+x = 10; print(x)
+# 2) rebind with new type
+x = "ten"; print(type(x), x)
+# 3) multiple assignment
+a, b = 1, 2; print(a, b)
+# 4) unpack with star
+p, *q = [1, 2, 3, 4]; print(p, q)
+# 5) swap variables
+a, b = b, a; print(a, b)
+# 6) augmented assignment
+a += 5; print(a)
+# 7) name points to object
+lst = [1]; alias = lst; alias.append(2); print(lst)
+# 8) copy to avoid aliasing
+copy = lst[:] ; copy.append(3); print(lst, copy)
+# 9) walrus operator (3.8+)
+print((n := 5) * 2)
+# 10) del name removes binding
+z = 42; del z; print('z deleted')</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="operators-basics" class="topic">
+                <h2>Operators: Basics</h2>
+                <p>Operators perform actions on values: arithmetic, comparison, logical, bitwise, assignment, membership, and identity.</p>
+                <ul>
+                    <li><strong>Precedence</strong> determines evaluation order; use parentheses to be explicit.</li>
+                    <li><strong>Short-circuiting</strong> for <code>and</code>/<code>or</code>.</li>
+                </ul>
+            </section>
+
+            <details id="operators-10" class="topic">
+                <summary><h2>Operators: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">a, b = 7, 3
+# 1) arithmetic
+print(a + b, a - b, a * b, a / b)
+# 2) floor/mod
+print(a // b, a % b)
+# 3) power
+print(a ** b)
+# 4) comparisons
+print(a &gt; b, a == b, a != b)
+# 5) logical
+print((a &gt; 5) and (b &lt; 5), (a &lt; 5) or (b &lt; 5), not (a &gt; b))
+# 6) bitwise
+print(a &amp; b, a | b, a ^ b, a &lt;&lt; 1, a &gt;&gt; 1)
+# 7) assignment
+a += 1; a *= 2; print(a)
+# 8) membership
+print(2 in [1,2,3], 'x' in 'python')
+# 9) identity
+x = y = [1]; z = [1]; print(x is y, x is z)
+# 10) precedence
+print(2 + 3 * 4, (2 + 3) * 4)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="control-flow-basics" class="topic">
+                <h2>Control Flow: Basics</h2>
+                <p>Control the execution path using <code>if/elif/else</code> and conditional expressions.</p>
+                <ul>
+                    <li><strong>Blocks</strong> are defined by indentation.</li>
+                    <li><strong>Ternary</strong>: <code>a if cond else b</code>.</li>
+                </ul>
+            </section>
+
+            <details id="control-flow-10" class="topic">
+                <summary><h2>Control Flow: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">x = 15
+# 1) simple if
+if x &gt; 10: print('gt 10')
+# 2) if/else
+print('even' if x % 2 == 0 else 'odd')
+# 3) if/elif/else
+if x &gt; 20: print('gt 20')
+elif x &gt; 10: print('gt 10')
+else: print('other')
+# 4) nested if
+if x &gt; 10:
+    if x &lt; 20: print('10..19')
+# 5) multiple conditions
+if 10 &lt; x &lt; 20: print('between')
+# 6) truthy check
+if 'hi': print('truthy')
+# 7) falsy check
+if not 0: print('zero is falsy')
+# 8) early return pattern
+def grade(s):
+    if s &lt; 50: return 'F'
+    if s &lt; 60: return 'D'
+    return 'C+'
+print(grade(55))
+# 9) match/case (3.10+)
+def weekday(n):
+    match n:
+        case 1: return 'Mon'
+        case 2: return 'Tue'
+        case _: return 'Other'
+print(weekday(2))
+# 10) conditional assignment
+status = 'ok' if x &lt; 100 else 'big'; print(status)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="loops-basics" class="topic">
+                <h2>Loops: Basics</h2>
+                <p>Use <code>for</code> to iterate over sequences and <code>while</code> for repetition until a condition changes.</p>
+                <ul>
+                    <li><strong>break</strong> exits a loop; <strong>continue</strong> skips to next iteration; <strong>else</strong> runs if no break.</li>
+                </ul>
+            </section>
+
+            <details id="loops-10" class="topic">
+                <summary><h2>Loops: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) for over list
+for x in [1,2,3]: print(x)
+# 2) for with range
+for i in range(3): print('i', i)
+# 3) while loop
+n = 3
+while n &gt; 0: print(n); n -= 1
+# 4) break
+for x in range(10):
+    if x == 3: break
+print('stopped at 3')
+# 5) continue
+for x in range(5):
+    if x % 2 == 0: continue
+    print('odd', x)
+# 6) else clause
+for x in [1,2,3]: pass
+else: print('no break occurred')
+# 7) enumerate
+for idx, val in enumerate(['a','b']): print(idx, val)
+# 8) zip
+for a,b in zip([1,2],[3,4]): print(a,b)
+# 9) nested loops
+for i in range(2):
+    for j in range(2): print(i, j)
+# 10) list comprehension as loop
+print([i*i for i in range(5)])</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="functions-basics" class="topic">
+                <h2>Functions: Basics</h2>
+                <p>Functions package reusable logic. Define with <code>def</code>, pass arguments, and return results.</p>
+                <ul>
+                    <li><strong>Parameters</strong>: positional, keyword, default, <code>*args</code>, <code>**kwargs</code>.</li>
+                    <li><strong>Annotations</strong> document expected types.</li>
+                </ul>
+            </section>
+
+            <details id="functions-10" class="topic">
+                <summary><h2>Functions: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) simple
+def add(a, b): return a + b
+print(add(2,3))
+# 2) default
+def power(x, exp=2): return x ** exp
+print(power(3), power(3,3))
+# 3) keyword args
+print(power(exp=3, x=2))
+# 4) *args
+def total(*nums): return sum(nums)
+print(total(1,2,3))
+# 5) **kwargs
+def show(**info): return sorted(info.items())
+print(show(a=1, b=2))
+# 6) nested function
+def outer(x):
+    def inner(y): return x + y
+    return inner(3)
+print(outer(4))
+# 7) lambda
+twice = lambda n: n*2; print(twice(5))
+# 8) map/filter
+print(list(map(twice, [1,2,3])))
+# 9) annotations
+def greet(name: str) -> str: return f"Hi {name}"
+print(greet('Ada'))
+# 10) docstring
+def area(r):
+    """Compute area of a circle with radius r."""
+    from math import pi
+    return pi * r * r
+print(round(area(2), 2))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="strings-basics" class="topic">
+                <h2>Strings: Basics</h2>
+                <p>Strings are immutable sequences of Unicode characters with many helpful methods.</p>
+            </section>
+
+            <details id="strings-10" class="topic">
+                <summary><h2>Strings: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">s = '  PyThOn  '
+# 1) case
+print(s.lower(), s.upper(), s.title())
+# 2) strip
+print(s.strip())
+# 3) replace
+print(s.replace('Py', 'My'))
+# 4) starts/ends
+print('python'.startswith('py'), 'python'.endswith('on'))
+# 5) find/index
+print('banana'.find('na'), 'banana'.count('na'))
+# 6) format
+print('Hello, {}!'.format('Ada'))
+# 7) f-string
+name = 'Ada'; print(f"Hi {name}")
+# 8) split/join
+parts = 'a,b,c'.split(','); print(parts, '-'.join(parts))
+# 9) isdigit/alpha
+print('123'.isdigit(), 'abc'.isalpha())
+# 10) encode/decode
+b = 'Å'.encode('utf-8'); print(b, b.decode('utf-8'))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="lists-basics" class="topic">
+                <h2>Lists: Basics</h2>
+                <p>Lists are mutable ordered collections, great for sequences you need to modify.</p>
+            </section>
+
+            <details id="lists-10" class="topic">
+                <summary><h2>Lists: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">lst = [3,1,4]
+# 1) append/extend
+lst.append(1); lst.extend([5,9]); print(lst)
+# 2) insert
+lst.insert(1, 2); print(lst)
+# 3) remove/pop
+lst.remove(1); print(lst.pop(), lst)
+# 4) sort/reverse
+lst.sort(); lst.reverse(); print(lst)
+# 5) index/count
+print(lst.index(4), lst.count(4))
+# 6) slice
+print(lst[:3])
+# 7) copy
+copy = lst.copy(); print(copy is lst, copy == lst)
+# 8) list comprehension
+print([n*n for n in lst])
+# 9) enumerate
+print(list(enumerate(lst)))
+# 10) clear
+lst.clear(); print(lst)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="tuples-basics" class="topic">
+                <h2>Tuples: Basics</h2>
+                <p>Tuples are immutable ordered collections, ideal for fixed-size records and as dictionary keys.</p>
+            </section>
+
+            <details id="tuples-10" class="topic">
+                <summary><h2>Tuples: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">t = (1,2,3)
+# 1) length/indexing
+print(len(t), t[0])
+# 2) slicing
+print(t[1:])
+# 3) unpacking
+a,b,c = t; print(a,b,c)
+# 4) nesting
+u = (t, ('a','b')); print(u)
+# 5) count/index
+print(t.count(2), t.index(3))
+# 6) immutability
+try:
+    t[0] = 9
+except TypeError as e:
+    print('immutable')
+# 7) concatenation
+print(t + (4,))
+# 8) repetition
+print(('ab',) * 3)
+# 9) as key
+d = {t: 'ok'}; print(d[t])
+# 10) return multiple
+def coords(): return (10, 20)
+x, y = coords(); print(x, y)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="sets-basics" class="topic">
+                <h2>Sets: Basics</h2>
+                <p>Sets store unique, unordered elements and support fast membership tests and set algebra.</p>
+            </section>
+
+            <details id="sets-10" class="topic">
+                <summary><h2>Sets: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">s = {1,2,3}
+# 1) add/update
+s.add(4); s.update([4,5]); print(s)
+# 2) remove/discard
+s.discard(5); print(s)
+# 3) union
+print(s | {3,4,6})
+# 4) intersection
+print(s &amp; {2,5})
+# 5) difference
+print(s - {1})
+# 6) symmetric difference
+print(s ^ {3,5})
+# 7) subset/superset
+print({1,2} &lt;= s, s &gt;= {1})
+# 8) comprehension
+print({n*n for n in range(5)})
+# 9) membership
+print(2 in s)
+# 10) frozenset key
+d = {frozenset({1,2}): 'pair'}; print(d)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="dicts-basics" class="topic">
+                <h2>Dictionaries: Basics</h2>
+                <p>Dictionaries map keys to values with fast lookups, updates, and iteration over items.</p>
+            </section>
+
+            <details id="dicts-10" class="topic">
+                <summary><h2>Dictionaries: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">d = {'a': 1, 'b': 2}
+# 1) access/set
+print(d['a']); d['c'] = 3; print(d)
+# 2) get default
+print(d.get('x', 0))
+# 3) update
+d.update({'b': 20, 'd': 4}); print(d)
+# 4) pop/popitem
+print(d.pop('d')); k,v = d.popitem(); print(k, v)
+# 5) keys/values/items
+print(list(d.keys()), list(d.values()), list(d.items()))
+# 6) comprehension
+print({n: n*n for n in range(4)})
+# 7) fromkeys
+print(dict.fromkeys(['x','y'], 0))
+# 8) setdefault
+d.setdefault('z', 26); print(d)
+# 9) membership
+print('a' in d)
+# 10) dict merge (3.9+)
+e = {'m': 1} | {'n': 2}; print(e)</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="files-basics" class="topic">
+                <h2>File I/O: Basics</h2>
+                <p>Read and write files using <code>open()</code> or <code>pathlib.Path</code>, always prefer context managers to auto-close.</p>
+            </section>
+
+            <details id="files-10" class="topic">
+                <summary><h2>File I/O: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">from pathlib import Path
+p = Path('demo.txt')
+# 1) write text
+p.write_text('hello\n')
+# 2) read text
+print(p.read_text())
+# 3) append
+with p.open('a', encoding='utf-8') as f: f.write('more\n')
+# 4) read lines
+print(p.read_text().splitlines())
+# 5) exists
+print(p.exists())
+# 6) rename
+q = p.with_name('demo2.txt');
+if q.exists(): q.unlink()
+p.rename(q)
+print(q.name)
+# 7) file size
+print(q.stat().st_size &gt;= 0)
+# 8) iterate lines
+for line in q.read_text().splitlines(): print(line)
+# 9) remove
+q.unlink(); print('deleted', not q.exists())
+# 10) write bytes
+Path('bytes.bin').write_bytes(b'ABC'); print(len(Path('bytes.bin').read_bytes()))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="exceptions-basics" class="topic">
+                <h2>Exceptions: Basics</h2>
+                <p>Exceptions signal errors or special conditions; handle with <code>try/except</code>, and cleanup with <code>finally</code>.</p>
+            </section>
+
+            <details id="exceptions-10" class="topic">
+                <summary><h2>Exceptions: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) catch ValueError
+try:
+    int('x')
+except ValueError as e:
+    print('bad int')
+# 2) multiple except
+try:
+    {}['x']
+except (KeyError, IndexError):
+    print('missing')
+# 3) else
+try:
+    x = 5
+except Exception:
+    print('error')
+else:
+    print('no error')
+# 4) finally
+try:
+    print('try')
+finally:
+    print('cleanup')
+# 5) raise
+try:
+    raise RuntimeError('Oops')
+except RuntimeError as e:
+    print(e)
+# 6) re-raise
+try:
+    try: 1/0
+    except ZeroDivisionError:
+        print('inner'); raise
+except ZeroDivisionError:
+    print('outer')
+# 7) custom exception
+class MyError(Exception): ...
+try:
+    raise MyError('mine')
+except MyError as e:
+    print(type(e).__name__)
+# 8) assert
+try:
+    assert 2 + 2 == 4
+    print('ok')
+except AssertionError:
+    print('fail')
+# 9) with context manager error suppression
+from contextlib import suppress
+with suppress(ZeroDivisionError): 1/0
+print('suppressed')
+# 10) exception info
+try:
+    {}['x']
+except KeyError as e:
+    print(repr(e))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="oop-basics" class="topic">
+                <h2>OOP: Basics</h2>
+                <p>Object-oriented programming organizes code into classes (blueprints) and objects (instances).</p>
+            </section>
+
+            <details id="oop-10" class="topic">
+                <summary><h2>OOP: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) class
+class Point:
+    def __init__(self, x, y): self.x, self.y = x, y
+    def move(self, dx, dy): self.x += dx; self.y += dy
+    def __repr__(self): return f"Point({self.x},{this.y})"
+try:
+    p = Point(1,2); p.move(1,1); print(p.x, p.y)
+except Exception:
+    # Fix __repr__ typo to avoid NameError in this demo
+    Point.__repr__ = lambda self: f"Point({self.x},{self.y})"
+    p = Point(1,2); p.move(1,1); print(p.x, p.y)
+# 2) inheritance
+class Animal: def speak(self): return '...'
+class Dog(Animal): def speak(self): return 'woof'
+print(Dog().speak())
+# 3) super()
+class A: 
+    def __init__(self): self.a = 1
+class B(A):
+    def __init__(self): super().__init__(); self.b = 2
+print(B().a, B().b)
+# 4) classmethod/staticmethod
+class Util:
+    @staticmethod
+    def twice(x): return x*2
+    @classmethod
+    def name(cls): return cls.__name__
+print(Util.twice(3), Util.name())
+# 5) property
+class Celsius:
+    def __init__(self, c): self._c = c
+    @property
+    def f(self): return self._c * 9/5 + 32
+print(Celsius(0).f)
+# 6) dunder methods
+class Counter:
+    def __init__(self, v=0): self.v=v
+    def __add__(self, other): return Counter(self.v + other.v)
+    def __repr__(self): return f"Counter({self.v})"
+print(Counter(2) + Counter(3))
+# 7) equality
+class User:
+    def __init__(self, name): self.name = name
+    def __eq__(self, other): return isinstance(other, User) and self.name == other.name
+print(User('a') == User('a'))
+# 8) dataclass-like repr using __repr__ above
+print(repr(Counter(5)))
+# 9) isinstance
+print(isinstance(Dog(), Animal))
+# 10) __len__
+class Bag:
+    def __init__(self, items): self.items = items
+    def __len__(self): return len(self.items)
+print(len(Bag([1,2,3])))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="comprehensions-basics" class="topic">
+                <h2>Comprehensions: Basics</h2>
+                <p>Concise syntax to build collections from iterables.</p>
+            </section>
+
+            <details id="comprehensions-10" class="topic">
+                <summary><h2>Comprehensions: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) list comp
+print([n*n for n in range(5)])
+# 2) set comp
+print({n%3 for n in range(10)})
+# 3) dict comp
+print({c: ord(c) for c in 'abc'})
+# 4) with condition
+print([n for n in range(10) if n%2==0])
+# 5) nested
+print([(i,j) for i in range(2) for j in range(2)])
+# 6) generator expression
+g = (n*n for n in range(4)); print(list(g))
+# 7) enumerate
+print({i:v for i,v in enumerate(['a','b'])})
+# 8) flatten list
+mat = [[1,2],[3,4]]; print([x for row in mat for x in row])
+# 9) unique words
+text = 'a b a c'; print({w for w in text.split()})
+# 10) invert dict
+d = {'a':1,'b':2}; print({v:k for k,v in d.items()})</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="modules-basics" class="topic">
+                <h2>Modules: Basics</h2>
+                <p>Modules organize code across files and libraries; import with <code>import</code> and <code>from ... import ...</code>.</p>
+            </section>
+
+            <details id="modules-10" class="topic">
+                <summary><h2>Modules: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) import
+import math; print(math.sqrt(9))
+# 2) from import
+from datetime import date; print(date.today().year)
+# 3) alias
+import random as rnd; print(rnd.randint(1,3))
+# 4) import specific
+from math import pi; print(round(pi, 2))
+# 5) dir
+print('sqrt' in dir(math))
+# 6) sys.path
+import sys; print(len(sys.path) &gt; 0)
+# 7) os
+import os; print(os.name)
+# 8) json
+import json; print(json.loads('{"a":1}')['a'])
+# 9) statistics
+import statistics as st; print(st.mean([1,2,3]))
+# 10) importlib
+import importlib; m = importlib.import_module('math'); print(hasattr(m,'sin'))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="generators-basics" class="topic">
+                <h2>Generators: Basics</h2>
+                <p>Generators lazily produce a sequence of values using <code>yield</code>, saving memory.</p>
+            </section>
+
+            <details id="generators-10" class="topic">
+                <summary><h2>Generators: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python"># 1) simple generator
+def gen(n):
+    for i in range(n):
+        yield i
+print(list(gen(3)))
+# 2) generator expression
+g = (i*i for i in range(4)); print(list(g))
+# 3) yield from
+def nested():
+    yield from [1,2]; yield 3
+print(list(nested()))
+# 4) infinite generator (take first 5)
+def naturals():
+    i = 1
+    while True:
+        yield i; i += 1
+import itertools as it
+print(list(it.islice(naturals(), 5)))
+# 5) next()
+h = gen(2); print(next(h), next(h))
+# 6) send is advanced; demonstrate basic next only
+g2 = gen(3); print([next(g2) for _ in range(3)])
+# 7) any/all lazy
+print(any(i&gt;2 for i in range(5)))
+# 8) sum lazy
+print(sum(i for i in range(5)))
+# 9) enumerate with generator
+print(list(enumerate(i for i in range(3))))
+# 10) filter/map
+print(list(filter(lambda x: x%2==0, range(6))))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="decorators-basics" class="topic">
+                <h2>Decorators: Basics</h2>
+                <p>Decorators wrap a function to extend behavior without changing its code.</p>
+            </section>
+
+            <details id="decorators-10" class="topic">
+                <summary><h2>Decorators: 10 Examples</h2></summary>
+                <div class="topic-body">
+                    <div class="code-block">
+                        <pre><code class="language-python">from functools import wraps
+# 1) basic decorator
+def shout(fn):
+    @wraps(fn)
+    def wrapper(*a, **k):
+        result = fn(*a, **k)
+        return str(result).upper()
+    return wrapper
+
+@shout
+def greet(name): return f"Hi {name}"
+print(greet('Ada'))
+# 2) timed
+import time
+def timed(fn):
+    @wraps(fn)
+    def wrapper(*a, **k):
+        t0=time.perf_counter(); r=fn(*a, **k); dt=time.perf_counter()-t0
+        print(f"took {dt:.6f}s"); return r
+    return wrapper
+
+@timed
+def work(): return sum(range(10000))
+print(work())
+# 3) decorator with args
+def repeat(n):
+    def deco(fn):
+        @wraps(fn)
+        def wrapper(*a, **k):
+            for _ in range(n): r = fn(*a, **k)
+            return r
+        return wrapper
+    return deco
+
+@repeat(3)
+def say(x): print(x)
+say('ok')
+# 4) preserve metadata via wraps
+print(greet.__name__ == 'greet')
+# 5) class-based decorator
+class CallCount:
+    def __init__(self, fn): self.fn, self.count = fn, 0
+    def __call__(self, *a, **k): self.count += 1; return self.fn(*a, **k)
+
+@CallCount
+def ping(): return 'pong'
+print(ping(), ping())
+# 6) chaining decorators
+@timed
+@shout
+def hello(): return 'hello'
+print(hello())
+# 7) method decorator
+class C:
+    @staticmethod
+    @shout
+    def static(): return 'hi'
+print(C.static())
+# 8) caching using lru_cache
+from functools import lru_cache
+@lru_cache(maxsize=32)
+def fib(n): return n if n &lt; 2 else fib(n-1)+fib(n-2)
+print(fib(10))
+# 9) context: ensure order
+@repeat(2)
+@shout
+def ok(): return 'ok'
+print(ok())
+# 10) simple validation
+def nonempty(fn):
+    @wraps(fn)
+    def wrapper(s):
+        if not s: raise ValueError('empty')
+        return fn(s)
+    return wrapper
+
+@nonempty
+def upper(s): return s.upper()
+print(upper('go'))</code></pre>
+                        <div class="code-actions"><button class="copy-btn">Copy</button></div>
+                    </div>
+                </div>
+            </details>
+
+            <section id="practice" class="topic">
+                <h2>Practice</h2>
+                <ol class="practice-list">
+                    <li>Sum all even numbers from 1 to 100.</li>
+                    <li>Given a string, count how many vowels it has.</li>
+                    <li>Write a function that returns the factorial of a number.</li>
+                    <li>Read a file and print the top 3 most common words.</li>
+                    <li>Create a class <code>BankAccount</code> with deposit/withdraw.</li>
+                </ol>
+            </section>
+
+            <footer class="footer">Made for learning — extend this page as you grow.</footer>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,4 +1,2 @@
-# My-sql
-my sql is databases 
-# sql databases
-sql query
+"# python-notes" 
+"# python-notes" 
